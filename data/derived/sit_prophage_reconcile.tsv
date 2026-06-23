@@ -1,0 +1,50 @@
+isolate       region                                  genes                  len vHall pHall integ  verdict
+Zam_UTH_03    ENA|BNEZ01000001|BNEZ01000001.1|provir  sitC,sitD            51539    18     0 ENA|B  phage-like
+Zam_UTH_06    ENA|BNFC01000001|BNFC01000001.1|provir  iss2,sitA,sitB,s     50223    22     0 ENA|B  phage-like
+Zam_UTH_08    ENA|BNFE01000001|BNFE01000001.1|provir  iss2,sitA,sitB,s     53649    20     1 ENA|B  phage-like
+Zam_UTH_11    ENA|BNFH01000001|BNFH01000001.1|provir  sitC,sitD            51566    19     0 ENA|B  phage-like
+Zam_UTH_12    ENA|BNFI01000001|BNFI01000001.1|provir  sitA,sitB,sitC,s     50476    22     0 ENA|B  phage-like
+Zam_UTH_13    ENA|BNFJ01000001|BNFJ01000001.1|provir  iss2                 41573    18     0 ENA|B  phage-like
+Zam_UTH_15    ENA|BNFK01000001|BNFK01000001.1|provir  iss2                 42491    18     0 ENA|B  phage-like
+Zam_UTH_17    ENA|BNFL01000001|BNFL01000001.1|provir  iss2,sitA,sitB,s     50281    20     0 ENA|B  phage-like
+Zam_UTH_18    ENA|BNFM01000001|BNFM01000001.1|provir  iss2                 49220    20     0 ENA|B  phage-like
+Zam_UTH_20    ENA|BNFN01000001|BNFN01000001.1|provir  sitC,sitD            51552    18     0 ENA|B  phage-like
+Zam_UTH_21    ENA|BNFO01000001|BNFO01000001.1|provir  iss2                 43653    20     0 ENA|B  phage-like
+Zam_UTH_22    ENA|BNFP01000001|BNFP01000001.1|provir  iss2,sitA,sitB,s     50637    21     0 ENA|B  phage-like
+Zam_UTH_23    ENA|BNFQ01000001|BNFQ01000001.1|provir  sitC,sitD            51561    21     0 ENA|B  phage-like
+Zam_UTH_24    ENA|BNFR01000001|BNFR01000001.1|provir  iss2,sitA,sitB,s     50285    22     0 ENA|B  phage-like
+Zam_UTH_25    ENA|BNFS01000001|BNFS01000001.1|provir  iss2,sitA,sitB,s     50280    19     0 ENA|B  phage-like
+Zam_UTH_26    ENA|BNFT01000001|BNFT01000001.1|provir  sitC,sitD            49806    15     0 ENA|B  phage-like
+Zam_UTH_26    ENA|BNFT01000001|BNFT01000001.1|provir  iss2                 46094    22     0 ENA|B  phage-like
+Zam_UTH_27    ENA|BNFU01000001|BNFU01000001.1|provir  iss2                 43821    18     0 ENA|B  phage-like
+Zam_UTH_28    ENA|BNFV01000001|BNFV01000001.1|provir  iss2                 59406    20     0 ENA|B  phage-like
+Zam_UTH_29    ENA|BNFW01000003|BNFW01000003.1|provir  sitA,sitB,sitC,s     28290    20     0    NA  phage-like
+Zam_UTH_29    ENA|BNFW01000004|BNFW01000004.1|provir  iss2                 29514    11     0 ENA|B  phage-like
+Zam_UTH_31    ENA|BNFY01000003|BNFY01000003.1|provir  sitC,sitD            51559    19     0 ENA|B  phage-like
+Zam_UTH_32    ENA|BNFZ01000003|BNFZ01000003.1|provir  iss2                 30244    12     0 ENA|B  phage-like
+Zam_UTH_32    ENA|BNFZ01000005|BNFZ01000005.1|provir  sitA,sitB,sitC,s     13696     2     0    NA  phage-like
+Zam_UTH_33    ENA|BNGA01000001|BNGA01000001.1|provir  iss2                 43838    18     0 ENA|B  phage-like
+Zam_UTH_34    ENA|BNGB01000001|BNGB01000001.1|provir  iss2,sitA,sitB,s     32797    17     0    NA  phage-like
+Zam_UTH_34    ENA|BNGB01000004|BNGB01000004.1|provir  iss2                 45561    22     0 ENA|B  phage-like
+Zam_UTH_36    ENA|BNGC01000002|BNGC01000002.1|provir  sitA,sitB,sitC,s     26802    14     0    NA  phage-like
+Zam_UTH_36    ENA|BNGC01000003|BNGC01000003.1|provir  iss2                 40284    25     0 ENA|B  phage-like
+Zam_UTH_38    ENA|BNGE01000001|BNGE01000001.1|provir  iss2                 52465    24     0 ENA|B  phage-like
+Zam_UTH_38    ENA|BNGE01000001|BNGE01000001.1|provir  iss2                 42679    18     0 ENA|B  phage-like
+Zam_UTH_39    ENA|BNGF01000001|BNGF01000001.1|provir  sitA,sitB,sitC,s     51886    19     1 ENA|B  phage-like
+Zam_UTH_41    ENA|BNGH01000002|BNGH01000002.1|provir  iss2                 43822    20     0 ENA|B  phage-like
+Zam_UTH_41    ENA|BNGH01000005|BNGH01000005.1|provir  sitC,sitD            49813    15     0 ENA|B  phage-like
+Zam_UTH_43    ENA|BNGJ01000001|BNGJ01000001.1|provir  iss2,sitA,sitB,s     51119    21     0 ENA|B  phage-like
+Zam_UTH_45    ENA|BNGL01000001|BNGL01000001.1|provir  iss2                 53566    24     0 ENA|B  phage-like
+Zam_UTH_45    ENA|BNGL01000001|BNGL01000001.1|provir  iss2                 41591    19     0 ENA|B  phage-like
+Zam_UTH_46    ENA|BNGM01000002|BNGM01000002.1|provir  iss2                 32580    12     1 ENA|B  phage-like
+Zam_UTH_48    ENA|BNGO01000003|BNGO01000003.1|provir  iss2                 30841    10     1 ENA|B  phage-like
+Zam_UTH_51    ENA|BNGQ01000001|BNGQ01000001.1|provir  iss2                 62159    31     0 ENA|B  phage-like
+
+=== summary (region-level) ===
+  sit_region_phage      : 20
+  sit_region_suspect    : 0
+  iss_region_phage      : 28
+  iss_region_suspect    : 0
+
+Interpretation: if sit_region_suspect >> sit_region_phage, the sit-in-prophage
+signal is mostly mis-bounded chromosomal/island sequence -> keep the hedge.

@@ -1,0 +1,12 @@
+claim_id	manuscript_statement	value	source_file	generating_script	method_note
+genomes	number of E. coli assemblies analysed	36	data/accessions/sample_accessions.tsv	20_download_reads.sh	parent study Shawa et al 2021, BioProject PRJDB10450
+contiguity	contigs per genome	1 to 17, median 9.5	data/derived/contig_counts.tsv	10_contig_counts.sh	one genome (Zam_UTH_18) single-contig; hybrid MiSeq+MinION
+prophage_burden	predicted prophage regions per genome	2 to 9, median 6	data/derived/prophage_matrix.tsv	04_run_genomad_all.sh	geNomad 1.12.0, database v1.9
+iss2	isolates carrying iss2	25	data/derived/prophage_matrix.tsv	04_run_genomad_all.sh	abricate ecoli_vf within geNomad prophage regions
+sitA	isolates carrying sitA	13	data/derived/prophage_matrix.tsv	04_run_genomad_all.sh	per-gene positives
+sitB	isolates carrying sitB	13	data/derived/prophage_matrix.tsv	04_run_genomad_all.sh	per-gene positives
+sitC	isolates carrying sitC	20	data/derived/prophage_matrix.tsv	04_run_genomad_all.sh	per-gene positives
+sitD	isolates carrying sitD	20	data/derived/prophage_matrix.tsv	04_run_genomad_all.sh	per-gene positives
+sit_plasmid	isolates with plasmid-borne sitABCD	20	data/derived/sit_compartment.tsv	41_sit_compartment.py	geNomad plasmid score >=0.96; IncF backbone
+sit_chrom	isolates with chromosomal sitABCD	21	data/derived/sit_compartment.tsv	41_sit_compartment.py	several isolates carry both copies
+iss2_prophage	iss2 within geNomad provirus regions bearing viral hallmarks	yes	data/derived/sit_prophage_reconcile.tsv	40_sit_prophage_reconcile.py	region-level provirus join

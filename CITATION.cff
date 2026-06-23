@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the associated manuscript."
+title: "Virulence gene profiles of ExPEC from Zambia: secondary in silico analysis (code and reproducibility materials)"
+authors:
+  - family-names: "Nyondo"
+    given-names: "Frank Chilombolwa"
+    orcid: "https://orcid.org/0009-0003-7251-2232"
+    affiliation: "University of Zambia, Lusaka, Zambia"
+    email: "frank.nyondo@unza.ac.zm"
+repository-code: "https://github.com/chilonyondo-cyber/Zam_Virolome_Ecoligenomics"
+license: MIT

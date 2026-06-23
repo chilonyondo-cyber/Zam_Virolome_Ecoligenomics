@@ -1,0 +1,15 @@
+# raw and intermediate data (regenerable or public)
+*.fna
+*.fasta
+*.fastq*
+*.bam
+*.sam
+*.npz
+*.faa
+results/genomad/*/
+# editor and OS noise
+.DS_Store
+__pycache__/
+*.pyc
+# manuscript (kept out for rights and Zotero integrity)
+*.docx
